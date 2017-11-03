@@ -5,8 +5,8 @@ This wonderful robot is able to choose the colors of balls and put them in the a
 3. 1 x Sg90 Servo ([AliExpress Link](https://ru.aliexpress.com/item/Free-Shipping-SG90-9g-Mini-Micro-Servo-for-RC-for-RC-250-450-Helicopter-Airplane-Car/32357090842.html?spm=2114.13010608.0.0.3RsoHl))
 4. 1 x A4988 Stepper Motor Driver ([AliExpress Link](https://ru.aliexpress.com/item/1pcs-Reprap-Stepper-Driver-A4988-Stepper-Motor-Driver-Module-Dropshipping-color-GREEN/32649113954.html?spm=2114.13010608.0.0.a72a3D))
 
-You can see it in process - [YouTube Link](https://www.youtube.com/watch?v=Pw_7n6A6owI)
+You can see it in process - [YouTube Link](http://www.youtube.com/watch?v=Pw_7n6A6owI)
 
 Changed the design of the robot and a small part of the code.
 
-The result is - [YouTube Link](https://www.youtube.com/watch?)
+The result is - [YouTube Link](http://youtu.be/mSujD0A8kNA)
