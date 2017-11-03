@@ -8,6 +8,10 @@ This wonderful robot is able to choose the colors of balls and put them in the a
 
 You can see it in process - [YouTube Link](http://www.youtube.com/watch?v=Pw_7n6A6owI)
 
+![](https://youtu.be/mSujD0A8kNA)
+
 Changed the design of the robot and a small part of the code.
 
 The result is - [YouTube Link](http://youtu.be/mSujD0A8kNA)
+
+
