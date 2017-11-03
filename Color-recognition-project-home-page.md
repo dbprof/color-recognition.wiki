@@ -6,12 +6,14 @@ This wonderful robot is able to choose the colors of balls and put them in the a
 4. 1 x A4988 Stepper Motor Driver ([AliExpress Link](https://ru.aliexpress.com/item/1pcs-Reprap-Stepper-Driver-A4988-Stepper-Motor-Driver-Module-Dropshipping-color-GREEN/32649113954.html?spm=2114.13010608.0.0.a72a3D))
 5. 1 x TCRT5000 Reflective Optical Sensor ([AliExpress Link](https://ru.aliexpress.com/item/10-TCRT5000-avoidanc/32672744833.html?spm=a2g0s.9042311.0.0.fTA3vt))
 
-You can see it in process - [YouTube Link](http://www.youtube.com/watch?v=Pw_7n6A6owI)
+![You can see it in process](https://i.ytimg.com/vi/Pw_7n6A6owI/3.jpg?time=1509742620333)
 
-![](https://youtu.be/mSujD0A8kNA)
+[YouTube Link - http://www.youtube.com/watch?v=Pw_7n6A6owI](http://www.youtube.com/watch?v=Pw_7n6A6owI)
 
 Changed the design of the robot and a small part of the code.
 
-The result is - [YouTube Link](http://youtu.be/mSujD0A8kNA)
+![The result is](https://i.ytimg.com/vi/mSujD0A8kNA/3.jpg?time=1509742383860)
+
+[YouTube Link - http://youtu.be/mSujD0A8kNA](http://youtu.be/mSujD0A8kNA)
 
 
