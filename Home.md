@@ -18,6 +18,6 @@ Changed the design of the robot and a small part of the code.
 [YouTube Link - http://youtu.be/mSujD0A8kNA](http://youtu.be/mSujD0A8kNA)
 
 The schema in fritzing:
-
+![Connection schema](https://github.com/dbprof/color-recognition/blob/master/color-recognition.png)
 
 
